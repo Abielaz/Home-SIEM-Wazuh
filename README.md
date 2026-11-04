@@ -17,9 +17,9 @@ Used to collect logs, review vulnerabilities, and write custom detection rules.
 ## Working:
 - Wazuh server & dashboard functional
 - Agents installed & successfully reporting to server
+- Email alerting for level 12 & above alerts via Postfix relay
 
 ## What's Next:
-- Installing agents on lab VMs from my TrueNAS server
 - Exploit lab VM & see effects on SIEM
 - ClamAV logs integration
 - Custom alert rules
