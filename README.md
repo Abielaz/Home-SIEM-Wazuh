@@ -18,6 +18,7 @@ Used to collect logs, review vulnerabilities, and write custom detection rules.
 - Wazuh server & dashboard functional
 - Agents installed & successfully reporting to server
 - Email alerting for level 12 & above alerts via Postfix relay
+- Alerting for Sysmon events in Win. 11 VM 
 
 ## What's Next:
 - Exploit lab VM & see effects on SIEM
