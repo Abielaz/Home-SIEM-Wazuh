@@ -15,7 +15,7 @@ collecting logs, reviewing vulnerabilities, and writing custom detection rules.
 </div>
 
 ---
-
+<div align="center">
 ## Goals
 
 - Get hands-on experience with a widely used SIEM
@@ -53,3 +53,4 @@ flowchart LR
 - [ ] Exploit a lab VM and observe the effects in the SIEM
 - [ ] Integrate ClamAV logs
 - [ ] Write custom alert rules
+</div>
