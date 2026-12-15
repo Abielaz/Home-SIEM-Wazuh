@@ -25,24 +25,24 @@ Collecting logs, reviewing vulnerabilities, and writing custom detection rules.
 
 ```mermaid
 flowchart LR
-    A[Desktop<br>CachyOS] -->|agent #1| S
-    B[Laptop<br>Arch Linux] -->|agent #2| S
-    C[VM<br>Windows 11 Enterprise] -->|agent #3 + Sysmon| S
-    S[Wazuh Server<br>Rocky Linux] -->|level 12+ alerts| P[Postfix relay] --> E[Email alert]
+    A[Desktop<br>CachyOS] -->| agent #1 | S
+    B[Laptop<br>Arch Linux] -->| agent #2 | S
+    C[VM<br>Windows 11 Enterprise] -->| agent #3 + Sysmon | S
+    S[Wazuh Server<br>Rocky Linux] -->| level 12+ alerts | P[Postfix relay] --> E[Email alert]
 ```
 
 <div align="center">
 
 | Role | System |
 |---|---|
-| **Wazuh server** | HP EliteDesk 800 G3 Mini, 16 GB RAM, Rocky Linux |
-| **Agent #1** | Desktop, CachyOS |
-| **Agent #2** | Laptop, Arch Linux |
-| **Agent #3** | VM, Windows 11 Enterprise |
+| Wazuh server | HP EliteDesk 800 G3 Mini, 16 GB RAM, Rocky Linux |
+| Agent #1 | Desktop, CachyOS |
+| Agent #2 | Laptop, Arch Linux |
+| Agent #3 | VM, Windows 11 Enterprise |
 
 </div>
 
-## Working
+## Completed
 
 - [x] Wazuh server and dashboard
 - [x] Agents installed and reporting to the server
