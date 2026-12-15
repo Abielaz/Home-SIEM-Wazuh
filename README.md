@@ -15,7 +15,7 @@ collecting logs, reviewing vulnerabilities, and writing custom detection rules.
 </div>
 
 ---
-<div align="center">
+
 ## Goals
 
 - Get hands-on experience with a widely used SIEM
@@ -32,7 +32,8 @@ flowchart LR
     C[VM<br>Windows 11 Enterprise] -->|agent + Sysmon| S
     S[Wazuh Server<br>Rocky Linux] -->|level 12+ alerts| P[Postfix relay] --> E[Email]
 ```
-
+<div align="center">
+    
 | Role | System |
 |---|---|
 | **Wazuh server** | HP EliteDesk 800 G3 Mini, 16 GB RAM, Rocky Linux |
@@ -40,6 +41,7 @@ flowchart LR
 | **Agent** | Laptop, Arch Linux |
 | **Agent** | VM, Windows 11 Enterprise |
 | **Network** | LAN only |
+</div>
 
 ## Working
 
@@ -53,4 +55,3 @@ flowchart LR
 - [ ] Exploit a lab VM and observe the effects in the SIEM
 - [ ] Integrate ClamAV logs
 - [ ] Write custom alert rules
-</div>
