@@ -57,7 +57,7 @@ flowchart LR
 
 ## Alerts & Fixes
 
-### 1. aiohttp
+### 1. AIOHTTP Package Vulnerabilities
 
 <div align="center">
 
